@@ -74,5 +74,4 @@ cd KPI-Tree
 
 This tool is one component of a broader effort to systematize commercial expertise into shareable, reusable infrastructure.
 
-→ [Sales Operating System repo](https://github.com/2snde/sales-operating-system)  
 → [Linktree](https://linktr.ee/stevesenade)
